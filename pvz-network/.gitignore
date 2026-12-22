@@ -1,0 +1,14 @@
+target/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.log
+.DS_Store
+Thumbs.db
+out/
+.github/modernize/
+*.password
+.env
+db.local.properties
+/pvz-network.jar
